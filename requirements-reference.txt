@@ -1,0 +1,21 @@
+# Python 3.10.20; Linux x86-64.
+# Install separate compatible CUDA builds: torch==2.8.0+cu128,
+# torchvision==0.23.0+cu128, and mmcv==2.1.0 with compiled CUDA ops.
+# Open-CD, MMSeg and MMPretrain are supplied as package-local sources.
+mmengine==0.10.7
+numpy==2.2.6
+opencv-python==4.13.0.92
+scipy==1.15.3
+einops==0.8.2
+timm==1.0.27
+Pillow==12.2.0
+ftfy==6.3.1
+regex==2026.5.9
+matplotlib==3.10.9
+prettytable==3.17.0
+scikit-image==0.25.2
+model-index==0.1.11
+pyyaml==6.0.3
+psutil==7.2.2
+rasterio==1.4.4
+shapely==2.1.2
